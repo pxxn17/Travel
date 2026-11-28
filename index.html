@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAPAN TRIP 2027 | แพลนเที่ยวญี่ปุ่น 11 - 15 พ.ค. 2027</title>
+    
+    <!-- Google Fonts: Prompt, Noto Serif JP & Sarabun -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700;900&family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'Sarabun', 'sans-serif'],
+                        serifjp: ['"Noto Serif JP"', 'serif'],
+                    },
+                    colors: {
+                        washi: {
+                            50: '#FDFBF7',
+                            100: '#F9F5EB',
+                            200: '#EFE8D8',
+                            300: '#E2D6BE',
+                        },
+                        torii: {
+                            DEFAULT: '#C83E37',
+                            dark: '#9E2A24',
+                            light: '#E65A53',
+                        },
+                        indigojp: {
+                            DEFAULT: '#1D3557',
+                            dark: '#112138',
+                            light: '#2E4F7D',
+                        },
+                        sakura: {
+                            light: '#FDE8EC',
+                            DEFAULT: '#F4ACB7',
+                            dark: '#D87A8A',
+                        },
+                        matcha: '#4A6B53',
+                        goldjp: '#C59B27'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* พื้นหลังลายกระดาษสาญี่ปุ่น (Washi Texture) */
+        body {
+            background-color: #F9F5EB;
+            background-image: 
+                radial-gradient(rgba(200, 62, 55, 0.04) 1px, transparent 0),
+                radial-gradient(rgba(29, 53, 87, 0.04) 1px, transparent 0);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+            color: #1F2937;
+            overflow-x: hidden;
+        }
+
+        /* ลวดลายคลื่นญี่ปุ่น Seigaiha SVG Pattern */
+        .bg-seigaiha {
+            background-color: #1D3557;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1.2' stroke-opacity='0.08'%3E%3Ccircle cx='40' cy='40' r='36'/%3E%3Ccircle cx='40' cy='40' r='28'/%3E%3Ccircle cx='40' cy='40' r='20'/%3E%3Ccircle cx='40' cy='40' r='12'/%3E%3Ccircle cx='0' cy='40' r='36'/%3E%3Ccircle cx='0' cy='40' r='28'/%3E%3Ccircle cx='0' cy='40' r='20'/%3E%3Ccircle cx='0' cy='40' r='12'/%3E%3Ccircle cx='80' cy='40' r='36'/%3E%3Ccircle cx='80' cy='40' r='28'/%3E%3Ccircle cx='80' cy='40' r='20'/%3E%3Ccircle cx='80' cy='40' r='12'/%3E%3Ccircle cx='20' cy='20' r='36'/%3E%3Ccircle cx='20' cy='20' r='28'/%3E%3Ccircle cx='20' cy='20' r='20'/%3E%3Ccircle cx='20' cy='20' r='12'/%3E%3Ccircle cx='60' cy='20' r='36'/%3E%3Ccircle cx='60' cy='20' r='28'/%3E%3Ccircle cx='60' cy='20' r='20'/%3E%3Ccircle cx='60' cy='20' r='12'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* ตราประทับญี่ปุ่น Hanko Stamp */
+        .hanko-stamp {
+            border: 2.5px solid #C83E37;
+            color: #C83E37;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 900;
+            letter-spacing: 0.1em;
+            box-shadow: inset 0 0 0 1px rgba(200, 62, 55, 0.3);
+        }
+
+        /* แอนิเมชันกลีบซากุระร่วง */
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.85;
+            }
+            85% {
+                opacity: 0.85;
+            }
+            100% {
+                transform: translateY(105vh) translateX(80px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .sakura-petal {
+            position: fixed;
+            top: -10%;
+            pointer-events: none;
+            z-index: 40;
+            animation: fall linear infinite;
+        }
+
+        /* ซ่อน Scrollbar ของแถบเมนูวันบนมือถือ */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* เส้นไทม์ไลน์ */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 24px;
+            bottom: -16px;
+            left: 19px;
+            width: 2px;
+            background: repeating-linear-gradient(
+                to bottom,
+                #C83E37 0,
+                #C83E37 6px,
+                transparent 6px,
+                transparent 12px
+            );
+            opacity: 0.45;
+        }
+        .timeline-item:last-child .timeline-line::before {
+            display: none;
+        }
+
+        /* เอฟเฟกต์การ์ดญี่ปุ่น */
+        .jp-card {
+            background: rgba(253, 251, 247, 0.95);
+            border: 1px solid #E2D6BE;
+            box-shadow: 0 8px 24px -6px rgba(29, 53, 87, 0.08);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .jp-card:hover {
+            box-shadow: 0 12px 28px -6px rgba(29, 53, 87, 0.14);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-torii selection:text-white">
+
+    <!-- Container สำหรับกลีบซากุระร่วง -->
+    <div id="sakura-container" aria-hidden="true"></div>
+
+    <!-- ================= HERO HEADER ================= -->
+    <header class="relative bg-seigaiha text-white overflow-hidden border-b-4 border-torii shadow-xl">
+        <!-- วงกลมพระอาทิตย์สีแดงชาด (Hinomaru Accent) -->
+        <div class="absolute -top-24 -right-24 w-72 h-72 md:w-96 md:h-96 rounded-full bg-torii opacity-25 blur-sm pointer-events-none"></div>
+        <div class="absolute top-10 right-12 w-36 h-36 md:w-52 md:h-52 rounded-full bg-torii opacity-80 pointer-events-none hidden sm:block"></div>
+        
+        <!-- ลวดลายภูเขาไฟฟูจิด้านล่างขวา -->
+        <svg class="absolute bottom-0 right-0 w-72 md:w-[460px] h-auto opacity-20 pointer-events-none" viewBox="0 0 400 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 140 L155 25 Q200 18 245 25 L380 140 Z" fill="#FFFFFF"/>
+            <path d="M155 25 Q200 18 245 25 L268 48 L242 42 L222 55 L200 40 L178 54 L158 42 L132 48 Z" fill="#F4ACB7"/>
+        </svg>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-14 relative z-10">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                
+                <div class="flex items-start gap-4 sm:gap-6">
+                    <!-- ตราประทับ Hanko ญี่ปุ่น -->
+                    <div class="hanko-stamp bg-washi-50 px-2 py-3 rounded-lg text-lg sm:text-xl select-none shrink-0 shadow-md">
+                        日本旅
+                    </div>
+
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-xs sm:text-sm font-medium text-sakura-light mb-3">
+                            <span class="w-2 h-2 rounded-full bg-torii animate-pulse"></span>
+                            <span>東京 • 河口湖 • 池袋 (Tokyo - Kawaguchiko - Ikebukuro)</span>
+                        </div>
+                        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white drop-shadow-sm">
+                            JAPAN TRIP <span class="text-sakura">2027</span>
+                        </h1>
+                        <p class="mt-2 text-base sm:text-lg text-washi-200 font-light flex flex-wrap items-center gap-x-4 gap-y-1">
+                            <span><i class="fa-regular fa-calendar-check text-sakura mr-1.5"></i>11 – 15 พฤษภาคม 2027 (5 วัน 4 คืน)</span>
+                            <span class="hidden sm:inline text-white/40">|</span>
+                            <span><i class="fa-solid fa-torii-gate text-torii-light mr-1.5"></i>แผนการเดินทางฉบับสมบูรณ์</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ปุ่มเครื่องมือด่วน (Checklist & เปิด/ปิดรายละเอียดทั้งหมด) -->
+                <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+                    <button onclick="toggleChecklistModal()" class="flex-1 md:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-torii hover:bg-torii-dark text-white font-medium text-sm shadow-lg transition cursor-pointer">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                        <span>เช็กลิสต์เตรียมตัว</span>
+                        <span id="checklist-badge" class="ml-1 px-2 py-0.5 text-xs bg-white text-torii rounded-full font-bold">0/6</span>
+                    </button>
+                    <button id="toggle-all-details-btn" onclick="toggleAllTransitNotes()" class="flex-1 md:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/25 font-medium text-sm backdrop-blur-sm transition cursor-pointer">
+                        <i class="fa-solid fa-route"></i>
+                        <span id="toggle-all-text">ย่อวิธีเดินทางทั้งหมด</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= STICKY DAY NAVIGATION BAR ================= -->
+    <nav class="sticky top-0 z-30 bg-washi-50/95 backdrop-blur-md border-b border-washi-300 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3 gap-2 overflow-x-auto no-scrollbar" id="day-tabs">
+                <button onclick="selectDay('all')" data-day="all" class="day-tab active shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <span>ทั้งหมด (All Days)</span>
+                </button>
+                <button onclick="selectDay(1)" data-day="1" class="day-tab shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer">
+                    <span class="w-6 h-6 rounded-full bg-torii/15 text-torii flex items-center justify-center text-xs font-bold">1</span>
+                    <div class="text-left leading-tight">
+                        <div>Day 1 (11 พ.ค.)</div>
+                        <div class="text-[11px] font-normal opacity-75">Shinjuku • Asakusa</div>
+                    </div>
+                </button>
+                <button onclick="selectDay(2)" data-day="2" class="day-tab shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer">
+                    <span class="w-6 h-6 rounded-full bg-indigojp/15 text-indigojp flex items-center justify-center text-xs font-bold">2</span>
+                    <div class="text-left leading-tight">
+                        <div>Day 2 (12 พ.ค.)</div>
+                        <div class="text-[11px] font-normal opacity-75">ขับรถเที่ยว Kawaguchiko</div>
+                    </div>
+                </button>
+                <button onclick="selectDay(3)" data-day="3" class="day-tab shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer">
+                    <span class="w-6 h-6 rounded-full bg-matcha/15 text-matcha flex items-center justify-center text-xs font-bold">3</span>
+                    <div class="text-left leading-tight">
+                        <div>Day 3 (13 พ.ค.)</div>
+                        <div class="text-[11px] font-normal opacity-75">วิวฟูจิเต็มลูก • Ikebukuro</div>
+                    </div>
+                </button>
+                <button onclick="selectDay(4)" data-day="4" class="day-tab shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer">
+                    <span class="w-6 h-6 rounded-full bg-goldjp/20 text-amber-800 flex items-center justify-center text-xs font-bold">4</span>
+                    <div class="text-left leading-tight">
+                        <div>Day 4 (14 พ.ค.)</div>
+                        <div class="text-[11px] font-normal opacity-75">Harry Potter Studio</div>
+                    </div>
+                </button>
+                <button onclick="selectDay(5)" data-day="5" class="day-tab shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold transition flex items-center gap-2 cursor-pointer">
+                    <span class="w-6 h-6 rounded-full bg-torii/15 text-torii flex items-center justify-center text-xs font-bold">5</span>
+                    <div class="text-left leading-tight">
+                        <div>Day 5 (15 พ.ค.)</div>
+                        <div class="text-[11px] font-normal opacity-75">Narita • เดินทางกลับ</div>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12" id="itinerary-container">
+        <!-- เนื้อหาแต่ละวันจะถูก Render ผ่าน JavaScript เพื่อความสมบูรณ์และโต้ตอบได้ลื่นไหล -->
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-indigojp-dark text-washi-200 border-t-4 border-torii mt-16 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span class="font-serifjp text-2xl text-torii-light font-bold">良い旅を！</span>
+                <div>
+                    <p class="font-semibold text-white">JAPAN TRIP 2027 (11 – 15 พฤษภาคม 2027)</p>
+                    <p class="text-xs text-washi-300">ขอให้เดินทางโดยสวัสดิภาพและสนุกกับการท่องเที่ยวญี่ปุ่น</p>
+                </div>
+            </div>
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm transition flex items-center gap-2 cursor-pointer">
+                <i class="fa-solid fa-arrow-up"></i>
+                <span>กลับขึ้นด้านบน</span>
+            </button>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL: CHECKLIST เตรียมตัว & การจองสำคัญ ================= -->
+    <div id="checklist-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-indigojp-dark/70 backdrop-blur-sm p-4">
+        <div class="bg-washi-50 border-2 border-washi-300 rounded-2xl max-w-lg w-full shadow-2xl overflow-hidden animate-[fadeIn_0.2s_ease-out]">
+            <div class="bg-seigaiha text-white px-6 py-4 flex items-center justify-between border-b-2 border-torii">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-torii-gate text-sakura text-lg"></i>
+                    <h3 class="font-bold text-lg">เช็กลิสต์เตรียมตัว & การจองสำคัญ</h3>
+                </div>
+                <button onclick="toggleChecklistModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/25 flex items-center justify-center text-white transition cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-3 max-h-[70vh] overflow-y-auto" id="checklist-items">
+                <!-- รายการ Checklist จะถูกสร้างด้วย JS -->
+            </div>
+            <div class="px-6 py-3 bg-washi-100 border-t border-washi-200 flex items-center justify-between text-xs text-gray-600">
+                <span>บันทึกสถานะอัตโนมัติในเบราว์เซอร์ของคุณ</span>
+                <button onclick="toggleChecklistModal()" class="px-4 py-2 rounded-lg bg-indigojp text-white font-medium hover:bg-indigojp-dark transition cursor-pointer">ปิดหน้าต่าง</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= JAVASCRIPT DATA & LOGIC ================= -->
+    <script>
+        // ข้อมูลแพลนเที่ยวญี่ปุ่นครบทั้ง 5 วันตามเอกสารแนบ
+        const tripData = [
+            {
+                day: 1,
+                date: "11/5/2027",
+                jpTitle: "第一日 • 東京到着と浅草・新宿",
+                title: "Day 1: เดินทางถึงโตเกียว • ชินจูกุ • วัดอาซากุสะ • โตเกียวทาวเวอร์",
+                subtitle: "เริ่มต้นทริปญี่ปุ่น! นั่ง N'EX เข้าเมือง เที่ยววัดโคมแดง ชมวิวโตเกียวทาวเวอร์ และแวะดูแมวยักษ์ 3D",
+                themeColor: "torii",
+                hotel: "Premier Hotel Cabin Shinjuku",
+                highlights: [
+                    {
+                        name: "วัด Sensoji & โคมแดงคามินาริมง",
+                        tag: "Asakusa • 13:00 – 15:30",
+                        desc: "แลนด์มาร์กสุดคลาสสิกแห่งโตเกียว ถ่ายรูปคู่โคมแดงยักษ์ Kaminarimon และเดินชิมของอร่อยถนน Nakamise",
+                        image: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Sensoji Temple Asakusa"
+                    },
+                    {
+                        name: "Tokyo Tower (โตเกียวทาวเวอร์)",
+                        tag: "Daimon • 15:45 – 17:45",
+                        desc: "หอคอยสื่อสารสีส้มแดงอันเป็นสัญลักษณ์ของกรุงโตเกียว ชมบรรยากาศช่วงเย็นสุดโรแมนติก",
+                        image: "https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Tokyo Tower"
+                    },
+                    {
+                        name: "The Giant 3D Cat & ย่าน Shinjuku",
+                        tag: "Shinjuku • 19:00",
+                        desc: "ชมป้ายบิลบอร์ดแมวสามสี 3 มิติสุดน่ารักหน้าสถานี Shinjuku พร้อมเดินเล่นช้อปปิ้งยามค่ำคืน",
+                        image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Shinjuku Tokyo Night"
+                    }
+                ],
+                dayNotes: [
+                    "ทำ Visit Japan Web กรอกข้อมูลล่วงหน้า 1-7 วันก่อนบิน",
+                    "จองตั๋ว JR Line (Narita Express) ที่ Terminal 1 (Klook 736 บาท/คน)"
+                ],
+                schedule: [
+                    {
+                        time: "23:10 – 07:30",
+                        location: "Visit Japan Web & ลงเครื่องที่ Narita Airport (NRT)",
+                        icon: "fa-plane-arrival",
+                        type: "flight",
+                        plan: "มองหาป้าย Visit Japan Web เปิด QR Code เพื่อผ่าน ตม. / รับกระเป๋า / ศุลกากร (Customs)"
+                    },
+                    {
+                        time: "07:30 – 09:00",
+                        location: "ซื้อ/เติมบัตร IC Card (Suica)",
+                        icon: "fa-credit-card",
+                        type: "ticket",
+                        plan: "ซื้อที่สนามบิน (ง่ายสุด) คนละ 1 ใบ (3,000 เยน x 2 ใบ ≈ 1,271 x 2 = 2,542 บาท) บัตรเติมเงินใช้จ่ายกับรถไฟ รถบัส และร้านสะดวกซื้อ"
+                    },
+                    {
+                        time: "09:46 – 11:11",
+                        location: "Narita Express (N'EX) ลงที่ Shinjuku Station",
+                        icon: "fa-train-subway",
+                        type: "transit",
+                        badge: "Klook 736฿/คน",
+                        plan: "เดินมองหาป้าย JR Line หรือ Narita Express (N’EX) แล้วนำ Booking ไปสแกนรับตั๋วที่เครื่องออกตั๋ว",
+                        transitDetails: [
+                            "หากสแกนที่เครื่องออกตั๋วไม่ได้ ให้ชูหน้า Booking ให้เจ้าหน้าที่ (จนท.) ช่วยออกตั๋วให้ได้เลย"
+                        ]
+                    },
+                    {
+                        time: "11:30 – 12:00",
+                        location: "โรงแรม Premier Hotel Cabin Shinjuku",
+                        icon: "fa-suitcase-rolling",
+                        type: "hotel",
+                        plan: "นำกระเป๋าเดินทางไปฝากไว้ที่ Lobby โรงแรมก่อนออกเที่ยว"
+                    },
+                    {
+                        time: "12:00 – 13:00",
+                        location: "ห้าง NEWoMan Shinjuku / Lumine 1 / Lumine Est",
+                        icon: "fa-utensils",
+                        type: "food",
+                        plan: "รับประทานมื้อเที่ยงที่ห้างที่เชื่อมกับสถานี Shinjuku"
+                    },
+                    {
+                        time: "13:00 – 15:30",
+                        location: "Asakusa (วัด Sensoji & โคมแดงคามินาริมง)",
+                        icon: "fa-torii-gate",
+                        type: "spot",
+                        plan: "เดินเที่ยววัดอาซากุสะ ถ่ายรูปโคมแดงคามินาริมงและถนนนากามิเสะ",
+                        transitDetails: [
+                            "1. นั่งรถไฟจากสถานี Shinjuku (Toei Shinjuku Line - S01) ไปลงสถานี Bakuro-Yokoyama (S09)",
+                            "2. เดินตามทางเชื่อมใต้ดินเพื่อเปลี่ยนสาย สังเกตป้าย Toei Asakusa Line (สายสีส้มแดง) ขึ้นที่สถานี Higashi-Nihombashi (A15)",
+                            "3. นั่งไปลงสถานี Asakusa Station (A18)"
+                        ]
+                    },
+                    {
+                        time: "15:45 – 17:45",
+                        location: "Tokyo Tower",
+                        icon: "fa-tower-observation",
+                        type: "spot",
+                        plan: "เดินทางไปชมความสวยงามของโตเกียวทาวเวอร์",
+                        transitDetails: [
+                            "เดินทางจาก Asakusa Station (A18) สายสีส้มแดง Toei Asakusa Line ลงสถานี Daimon (A09) แล้วเดินต่อไปที่ Tokyo Tower"
+                        ]
+                    },
+                    {
+                        time: "18:30",
+                        location: "กลับโรงแรม Premier Hotel Cabin Shinjuku",
+                        icon: "fa-bed",
+                        type: "hotel",
+                        plan: "Check-in รับห้องพัก และพักผ่อนเอาแรง 1 ชั่วโมง"
+                    },
+                    {
+                        time: "19:00",
+                        location: "The Giant 3D Cat (Shinjuku)",
+                        icon: "fa-cat",
+                        type: "spot",
+                        plan: "เปิด Google Maps เดินไปชมป้ายแมวยักษ์ 3D และเดินเล่นพักผ่อนย่านชินจูกุตามอัธยาศัย"
+                    },
+                    {
+                        time: "21:00",
+                        location: "กลับโรงแรม Premier Hotel Cabin Shinjuku",
+                        icon: "fa-moon",
+                        type: "hotel",
+                        plan: "พักผ่อนและจัดกระเป๋าเตรียมออกเดินทางสู่คาวากุจิโกะใน Day 2"
+                    }
+                ]
+            },
+            {
+                day: 2,
+                date: "12/5/2027",
+                jpTitle: "第二日 • 富士五湖ドライブ旅",
+                title: "Day 2: นั่งรถไฟ Fuji Excursion • ขับรถเที่ยวคาวากุจิโกะ & หมู่บ้านน้ำใส",
+                subtitle: "มุ่งหน้าสู่ดินแดนแห่งภูเขาไฟฟูจิ รับรถเช่าขับเที่ยวหมู่บ้านน้ำใส ทะเลสาบยามานากาโกะ และชมพระอาทิตย์ตก",
+                themeColor: "indigojp",
+                hotel: "Toyoko Inn Fuji Kawaguchiko Ohashi",
+                highlights: [
+                    {
+                        name: "Oshino Hakkai (หมู่บ้านน้ำใส)",
+                        tag: "Oshino • 13:00",
+                        desc: "หมู่บ้านโบราณที่มีบ่อน้ำผุดใสสะอาดจากหิมะละลายบนยอดเขาฟูจิ พร้อมฉากหลังภูเขาไฟฟูจิสุดอลังการ",
+                        image: "https://images.unsplash.com/photo-1578271887552-5ac3a72752bc?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Oshino Hakkai Mt Fuji"
+                    },
+                    {
+                        name: "Lake Yamanakako (ทะเลสาบยามานากาโกะ)",
+                        tag: "Yamanakako • 14:00",
+                        desc: "ทะเลสาบที่ใหญ่ที่สุดในบรรดาทะเลสาบทั้ง 5 รอบฟูจิ ขับรถจากหมู่บ้านน้ำใสเพียง 10 นาที",
+                        image: "https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Lake Yamanakako Mt Fuji"
+                    },
+                    {
+                        name: "Kawaguchiko Lake North (ชมพระอาทิตย์ตก)",
+                        tag: "Kawaguchiko • 15:30 – 18:00",
+                        desc: "จุดชมวิวริมทะเลสาบคาวากุจิโกะฝั่งเหนือ ชมแสงอาทิตย์ยามเย็นกระทบภูเขาไฟฟูจิ",
+                        image: "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Kawaguchiko Sunset"
+                    }
+                ],
+                dayNotes: [
+                    "ช่วงเช้าที่สถานี JR Shinjuku Station คนเยอะมาก ควรเผื่อเวลาเดินลากกระเป๋า 15–20 นาที",
+                    "หากพักโรงแรมริมทะเลสาบฝั่งเหนือ เดินออกจากโรงแรมเห็นวิวฟูจิได้เลย"
+                ],
+                schedule: [
+                    {
+                        time: "08:00",
+                        location: "Check out & ไปสถานี Shinjuku",
+                        icon: "fa-person-walking-luggage",
+                        type: "hotel",
+                        plan: "เช็กเอาต์ออกจากโรงแรม เผื่อเวลาเดินไป Shinjuku Station ประมาณ 15-20 นาที"
+                    },
+                    {
+                        time: "09:20",
+                        location: "สถานี JR Shinjuku Station",
+                        icon: "fa-triangle-exclamation",
+                        type: "transit",
+                        plan: "ลากกระเป๋าไปที่ชานชาลาสถานี (**ช่วงเช้าคนเยอะมาก ระวังหลงและเผื่อเวลา)"
+                    },
+                    {
+                        time: "09:30 – 11:30",
+                        location: "ขึ้นรถไฟ Fuji Excursion 11 (รอบ 09:30 น.)",
+                        icon: "fa-train",
+                        type: "transit",
+                        badge: "รถไฟด่วนตรงสู่ฟูจิ",
+                        plan: "นั่งรถไฟด่วน Fuji Excursion 11 ยิงตรงถึงสถานี Kawaguchiko Station"
+                    },
+                    {
+                        time: "12:00 – 12:30",
+                        location: "Toyota Rent a Car",
+                        icon: "fa-car",
+                        type: "car",
+                        plan: "ติดต่อรับรถเช่า นำกระเป๋าเก็บท้ายรถ พร้อมออกขับรถเที่ยวรอบทะเลสาบ"
+                    },
+                    {
+                        time: "13:00",
+                        location: "Oshino Hakkai (หมู่บ้านน้ำใส)",
+                        icon: "fa-water",
+                        type: "spot",
+                        plan: "เดินชมบ่อน้ำใสธรรมชาติ ถ่ายรูปวิวหมู่บ้านโบราณและชิมของกินท้องถิ่น"
+                    },
+                    {
+                        time: "14:00",
+                        location: "Lake Yamanakako (ทะเลสาบยามานากาโกะ)",
+                        icon: "fa-mountain-sun",
+                        type: "spot",
+                        plan: "ขับรถต่อจาก Oshino Hakkai เพียง 10 นาที ชมวิวฟูจิริมทะเลสาบยามานากาโกะ"
+                    },
+                    {
+                        time: "15:30 – 18:00",
+                        location: "Kawaguchiko Lake North",
+                        icon: "fa-sun",
+                        type: "spot",
+                        plan: "ขับรถเลียบทะเลสาบคาวากุจิโกะฝั่งเหนือ ถ่ายรูปและชมพระอาทิตย์ตกสุดประทับใจ"
+                    },
+                    {
+                        time: "18:30",
+                        location: "โรงแรม Toyoko Inn Fuji Kawaguchiko Ohashi",
+                        icon: "fa-hotel",
+                        type: "hotel",
+                        plan: "ขับรถเข้า Check-in โรงแรม (**หมายเหตุ: ถ้าพักโรงแรมริมทะเลสาบฝั่งเหนือ เดินออกจากโรงแรมเห็นวิวฟูจิได้เลย)"
+                    },
+                    {
+                        time: "19:30",
+                        location: "Kawaguchiko",
+                        icon: "fa-utensils",
+                        type: "food",
+                        plan: "ทานอาหารเย็นและพักผ่อนตามอัธยาศัย"
+                    }
+                ]
+            },
+            {
+                day: 3,
+                date: "13/5/2027",
+                jpTitle: "第三日 • 逆さ富士と池袋散策",
+                title: "Day 3: ถ่ายรูปฟูจิเต็มลูกยามเช้า • สวนดอกไม้ Oishi Park • เดินเล่น Ikebukuro",
+                subtitle: "ตื่นเช้ารับอากาศบริสุทธิ์เก็บภาพฟูจิมุมมหาชน คืนรถเช่า นั่งรถไฟกลับโตเกียวเข้าพักย่านอิเคะบุคุโระ",
+                themeColor: "matcha",
+                hotel: "Dai-ichi Inn Ikebukuro",
+                highlights: [
+                    {
+                        name: "Lawson Kawaguchiko & North Shore",
+                        tag: "Morning View • 06:30 – 07:20",
+                        desc: "ตื่นเช้าเช็กอากาศ เก็บภาพมุมฮิตหน้า Lawson และริมทะเลสาบฝั่งเหนือที่เห็นภูเขาไฟฟูจิเต็มลูก",
+                        image: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Kawaguchiko Morning View"
+                    },
+                    {
+                        name: "Oishi Park (สวนโออิชิ)",
+                        tag: "North Shore • 07:30 – 08:00",
+                        desc: "สวนดอกไม้ริมทะเลสาบคาวากุจิโกะฝั่งเหนือ ชมดอกไม้หลากสีสันตัดกับฉากหลังภูเขาไฟฟูจิ",
+                        image: "https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Oishi Park Flowers Mt Fuji"
+                    },
+                    {
+                        name: "ย่าน Ikebukuro (อิเคะบุคุโระ)",
+                        tag: "Tokyo • 17:00 – 20:00",
+                        desc: "ย่านช้อปปิ้งและแหล่งรวมอนิเมะสุดคึกคักทางตอนเหนือของโตเกียว เดินเล่นหาของอร่อยยามเย็น",
+                        image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Ikebukuro Tokyo"
+                    }
+                ],
+                dayNotes: [
+                    "ก่อนคืนรถเช่า Toyota Rent a Car อย่าลืมแวะเติมน้ำมันให้เต็มถังก่อนคืนรถ",
+                    "เมื่อลงรถไฟที่โตเกียว ให้มองหาป้าย JR Yamanote Line (สายวงกลมสีเขียว) เพื่อไปสถานี Ikebukuro"
+                ],
+                schedule: [
+                    {
+                        time: "05:30 – 06:00",
+                        location: "โรงแรม Toyoko Inn Fuji Kawaguchiko Ohashi",
+                        icon: "fa-cloud-sun",
+                        type: "hotel",
+                        plan: "ตื่นนอนเช็กสภาพอากาศและทัศนวิสัยภูเขาไฟฟูจิ"
+                    },
+                    {
+                        time: "06:30",
+                        location: "Lawson Kawaguchiko",
+                        icon: "fa-camera",
+                        type: "spot",
+                        plan: "แวะถ่ายรูปมุมยอดฮิต 15-30 นาที"
+                    },
+                    {
+                        time: "06:40 – 07:20",
+                        location: "Kawaguchiko North Shore",
+                        icon: "fa-mountain",
+                        type: "spot",
+                        plan: "ถ่ายรูปริมทะเลสาบฝั่งเหนือ (ช่วงเช้าอากาศนิ่ง เห็นภูเขาไฟฟูจิเต็มลูกชัดเจน)"
+                    },
+                    {
+                        time: "07:30 – 08:00",
+                        location: "Oishi Park (สวนดอกไม้โออิชิ)",
+                        icon: "fa-seedling",
+                        type: "spot",
+                        plan: "เดินชมสวนดอกไม้ (**อยู่ฝั่งเดียวกับ Kawaguchiko North Shore เดินทางสะดวกมาก)"
+                    },
+                    {
+                        time: "08:30 – 09:30",
+                        location: "โรงแรม Toyoko Inn Fuji Kawaguchiko Ohashi",
+                        icon: "fa-mug-hot",
+                        type: "hotel",
+                        plan: "รับประทานอาหารเช้าที่โรงแรม เก็บสัมภาระและเตรียมตัว Check out"
+                    },
+                    {
+                        time: "09:30 – 10:00",
+                        location: "Toyota Rent a Car",
+                        icon: "fa-gas-pump",
+                        type: "car",
+                        badge: "เติมน้ำมันก่อนคืนรถ",
+                        plan: "คืนรถเช่า (**อย่าลืมเติมน้ำมันก่อนคืนรถ) จากนั้นเดินเท้าไปสถานี Kawaguchiko Station"
+                    },
+                    {
+                        time: "10:00 – 10:30",
+                        location: "สถานี Kawaguchiko Station (ขึ้นรถไฟด่วน Fuji Excursion)",
+                        icon: "fa-train",
+                        type: "transit",
+                        plan: "ขึ้นรถไฟด่วน Fuji Excursion เดินทางกลับเข้าโตเกียว",
+                        transitDetails: [
+                            "หลังลงรถไฟที่สถานีชินจูกุ ให้เดินจากชานชาลา Fuji Excursion มองหาป้าย JR Line หรือ Yamanote Line (สายวงกลมป้ายสีเขียว)"
+                        ]
+                    },
+                    {
+                        time: "12:30",
+                        location: "JR Yamanote Line (สายสีเขียว)",
+                        icon: "fa-arrows-spin",
+                        type: "transit",
+                        plan: "ต่อรถไฟสายสีเขียว (JR Yamanote Line) นั่งไปลงที่สถานี Ikebukuro Station"
+                    },
+                    {
+                        time: "12:50",
+                        location: "สถานี Ikebukuro Station",
+                        icon: "fa-signs-post",
+                        type: "transit",
+                        plan: "หลังลงรถไฟ ให้มองหาป้ายทางออก West Exit เพื่อเดินไปที่โรงแรม"
+                    },
+                    {
+                        time: "14:00 – 15:00",
+                        location: "โรงแรม Dai-ichi Inn Ikebukuro",
+                        icon: "fa-hotel",
+                        type: "hotel",
+                        plan: "Check-in เข้าที่พัก (ทำเลดีมาก อยู่ใกล้สถานีเดินไปเพียง 3 นาทีถึง)"
+                    },
+                    {
+                        time: "15:00 – 17:00",
+                        location: "พักผ่อนตามอัธยาศัย",
+                        icon: "fa-couch",
+                        type: "hotel",
+                        plan: "พักผ่อนเติมพลังในห้องพัก"
+                    },
+                    {
+                        time: "17:00 – 20:00",
+                        location: "เดินเล่นย่าน Ikebukuro",
+                        icon: "fa-bag-shopping",
+                        type: "spot",
+                        plan: "เดินเล่นสำรวจที่เที่ยวใกล้ฉัน ช้อปปิ้งและหาของอร่อยทานในย่าน Ikebukuro"
+                    }
+                ]
+            },
+            {
+                day: 4,
+                date: "14/5/2027",
+                jpTitle: "第四日 • 魔法の世界へ（ハリー・ポッター）",
+                title: "Day 4: ตะลุยโลกเวทมนตร์ Warner Bros. Studio Tour Tokyo - Harry Potter",
+                subtitle: "ดื่มด่ำเบื้องหลังการสร้างภาพยนตร์ Harry Potter แบบจัดเต็ม 4–5 ชั่วโมงเต็มอิ่ม",
+                themeColor: "goldjp",
+                hotel: "Dai-ichi Inn Ikebukuro",
+                highlights: [
+                    {
+                        name: "Warner Bros. Studio Tour Tokyo (Harry Potter)",
+                        tag: "Toshimaen • 10:00 – 15:30",
+                        desc: "สตูดิโอทัวร์แฮร์รี่ พอตเตอร์ที่ใหญ่ที่สุดในเอเชีย ชมชานชาลา 9¾ ห้องโถงใหญ่ ตรอกไดแอกอน และชิมบัตเตอร์เบียร์",
+                        image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Harry Potter Studio Tour Tokyo"
+                    },
+                    {
+                        name: "Ikebukuro Evening Chill",
+                        tag: "Ikebukuro • 18:00",
+                        desc: "กลับมาพักผ่อนสบายๆ ย่าน Ikebukuro เก็บตกช้อปปิ้งของฝากก่อนวันเดินทางกลับ",
+                        image: "https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Tokyo Street Evening"
+                    }
+                ],
+                dayNotes: [
+                    "เผื่อเวลาเดินทางถึงหน้าสตูดิโอ 30 นาที (09:30 น.) เพื่อต่อคิวเข้ารอบ 10:00 น.",
+                    "เตรียม QR Code ตั๋วเข้าชมให้พร้อมบนมือถือ (ใช้เวลาเที่ยวด้านในประมาณ 4-5 ชั่วโมง)"
+                ],
+                schedule: [
+                    {
+                        time: "07:00 – 08:00",
+                        location: "โรงแรม Dai-ichi Inn Ikebukuro",
+                        icon: "fa-sun",
+                        type: "hotel",
+                        plan: "ตื่นนอน แต่งตัว เตรียมความพร้อม (ใส่ชุดธีมฮอกวอตส์ถ่ายรูปสวยมาก!)"
+                    },
+                    {
+                        time: "08:00 – 09:00",
+                        location: "เดินทางไปลงสถานี Toshimaen Station",
+                        icon: "fa-train-subway",
+                        type: "transit",
+                        plan: "ขึ้นรถไฟสาย Seibu Ikebukuro Line จาก Ikebukuro ไปลงที่สถานี Toshimaen Station ใช้เวลาเดินทางประมาณ 25 นาที"
+                    },
+                    {
+                        time: "09:30",
+                        location: "ถึง Harry Potter Studio Tokyo",
+                        icon: "fa-wand-sparkles",
+                        type: "spot",
+                        plan: "เดินทางถึงหน้าสตูดิโอ เผื่อเวลา 30 นาทีเพื่อถ่ายรูปด้านหน้าและต่อคิวรอบ 10:00 น."
+                    },
+                    {
+                        time: "10:00",
+                        location: "ต่อคิวเข้าด้านในสตูดิโอ",
+                        icon: "fa-qrcode",
+                        type: "ticket",
+                        badge: "เตรียม QR Code ตั๋ว",
+                        plan: "แสดง QR Code ตั๋วเข้าชมต่อเจ้าหน้าที่เพื่อเข้าสู่โลกเวทมนตร์"
+                    },
+                    {
+                        time: "10:30 – 15:30",
+                        location: "เข้าชม Harry Potter Studio Tour",
+                        icon: "fa-hat-wizard",
+                        type: "spot",
+                        plan: "เพลิดเพลินกับนิทรรศการ ฉากถ่ายทำจริง เครื่องแต่งกาย และร้านอาหารด้านใน (ใช้เวลาเที่ยวประมาณ 4-5 ชั่วโมง)"
+                    },
+                    {
+                        time: "17:00",
+                        location: "กลับโรงแรม Dai-ichi Inn Ikebukuro",
+                        icon: "fa-train",
+                        type: "transit",
+                        plan: "นั่งรถไฟจากสถานี Toshimaen Station กลับไปที่สถานี Ikebukuro Station"
+                    },
+                    {
+                        time: "18:00",
+                        location: "พักผ่อนตามอัธยาศัย",
+                        icon: "fa-bag-shopping",
+                        type: "hotel",
+                        plan: "ทานมื้อค่ำ เก็บตกซื้อของฝากย่าน Ikebukuro และจัดกระเป๋าเตรียมกลับไทย"
+                    }
+                ]
+            },
+            {
+                day: 5,
+                date: "15/5/2027",
+                jpTitle: "第五日 • 成田空港から帰国",
+                title: "Day 5: นั่ง Limousine Bus สู่สนามบินนาริตะ • ช้อปปิ้งดิวตี้ฟรี & บินกลับไทย",
+                subtitle: "เดินทางสู่สนามบินนาริตะอย่างสะดวกสบายด้วยรถบัส Limousine Bus ปิดทริปญี่ปุ่นอย่างสมบูรณ์แบบ",
+                themeColor: "torii",
+                hotel: "เดินทางกลับประเทศไทย",
+                highlights: [
+                    {
+                        name: "Airport Limousine Bus (Ikebukuro → NRT)",
+                        tag: "Hotel Metropolitan • 09:00 – 10:00",
+                        desc: "ขึ้นรถบัสลีมูซีนจากหน้าโรงแรม Hotel Metropolitan Tokyo ตรงสู่สนามบินนาริตะ ไม่ต้องแบกกระเป๋าขึ้นลงรถไฟ",
+                        image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Limousine Bus to Narita Airport"
+                    },
+                    {
+                        name: "Narita International Airport (NRT)",
+                        tag: "Narita • 10:30 – 17:00",
+                        desc: "อิ่มอร่อยมื้อสุดท้ายในญี่ปุ่น โหลดกระเป๋า และช้อปปิ้งขนมของฝากชื่อดังในสนามบินก่อนขึ้นเครื่องกลับไทย",
+                        image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80",
+                        fallbackText: "Narita Airport Flight Home"
+                    }
+                ],
+                dayNotes: [
+                    "รถบัส Limousine Bus ต้องจองล่วงหน้าก่อนเดินทาง 1 เดือนผ่านแอป Trip.com"
+                ],
+                schedule: [
+                    {
+                        time: "07:00",
+                        location: "โรงแรม Dai-ichi Inn Ikebukuro",
+                        icon: "fa-suitcase",
+                        type: "hotel",
+                        plan: "ตื่นนอน ตรวจเช็กสัมภาระ เก็บกระเป๋ารอ Check-out"
+                    },
+                    {
+                        time: "08:00",
+                        location: "เดินออกจากโรงแรม",
+                        icon: "fa-door-open",
+                        type: "hotel",
+                        plan: "Check-out ออกจากโรงแรม Dai-ichi Inn Ikebukuro"
+                    },
+                    {
+                        time: "09:00 – 10:00",
+                        location: "เดินเท้าไป Hotel Metropolitan Tokyo (ขึ้น Limousine Bus)",
+                        icon: "fa-bus",
+                        type: "transit",
+                        badge: "จองก่อน 1 เดือนผ่าน Trip",
+                        plan: "เดินเท้าไปจุดขึ้นรถบัสที่ Hotel Metropolitan Tokyo เตรียมตัวขึ้นรถบัส Limousine Bus (**ต้องจองล่วงหน้าก่อน 1 เดือนผ่าน Trip)"
+                    },
+                    {
+                        time: "10:30 – 12:15",
+                        location: "ถึงสนามบิน Narita Airport (NRT)",
+                        icon: "fa-plane-departure",
+                        type: "transit",
+                        plan: "รถบัสส่งถึงหน้าอาคารผู้โดยสารสนามบินนาริตะอย่างสะดวกสบาย"
+                    },
+                    {
+                        time: "12:30 – 13:00",
+                        location: "หาข้าวกินใน Narita Airport",
+                        icon: "fa-bowl-food",
+                        type: "food",
+                        plan: "รับประทานอาหารมื้อเที่ยงในสนามบินนาริตะ"
+                    },
+                    {
+                        time: "14:00 – 15:00",
+                        location: "เคาน์เตอร์เช็กอินสายการบิน",
+                        icon: "fa-passport",
+                        type: "ticket",
+                        plan: "ทำ Boarding Pass ติดแท็กโหลดกระเป๋า และเดินช้อปปิ้ง Duty Free เตรียมบินกลับไทย"
+                    },
+                    {
+                        time: "17:00 – 22:00",
+                        location: "ขึ้นเครื่องบินกลับประเทศไทย",
+                        icon: "fa-plane",
+                        type: "flight",
+                        plan: "ออกเดินทางจากสนามบินนาริตะ ถึงประเทศไทยโดยสวัสดิภาพ"
+                    }
+                ]
+            }
+        ];
+
+        // รายการเช็กลิสต์เตรียมตัวก่อนเดินทาง
+        const defaultChecklist = [
+            { id: "vjw", text: "ลงทะเบียน Visit Japan Web (กรอกข้อมูลล่วงหน้า 1-7 วันก่อนบิน)", tag: "สำคัญมาก" },
+            { id: "nex", text: "จองตั๋วรถไฟ Narita Express (N'EX) Terminal 1 ผ่าน Klook (736฿/คน)", tag: "Day 1" },
+            { id: "fuji_train", text: "จองตั๋วรถไฟด่วน Fuji Excursion 11 (รอบ 09:30 น. Shinjuku → Kawaguchiko)", tag: "Day 2" },
+            { id: "car_rent", text: "จองรถเช่า Toyota Rent a Car สาขา Kawaguchiko + เตรียมใบขับขี่สากล", tag: "Day 2-3" },
+            { id: "hp_ticket", text: "จองตั๋ว Harry Potter Studio Tokyo รอบ 10:00 น. & เซฟ QR Code", tag: "Day 4" },
+            { id: "limo_bus", text: "จองรถบัส Limousine Bus (Hotel Metropolitan → Narita) ล่วงหน้า 1 เดือนผ่าน Trip", tag: "Day 5" }
+        ];
+
+        let currentSelectedDay = 'all';
+        let showTransitDetails = true;
+
+        // สร้างกลีบซากุระร่วงตกแต่งเบาๆ
+        function createSakuraPetals() {
+            const container = document.getElementById('sakura-container');
+            const petalCount = 14;
+            for (let i = 0; i < petalCount; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'sakura-petal';
+                const left = Math.random() * 100;
+                const duration = 12 + Math.random() * 14;
+                const delay = Math.random() * 12;
+                const size = 12 + Math.random() * 10;
+
+                petal.style.left = `${left}vw`;
+                petal.style.animationDuration = `${duration}s`;
+                petal.style.animationDelay = `${delay}s`;
+                petal.innerHTML = `
+                    <svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="#F4ACB7" opacity="0.7">
+                        <path d="M12 2C9 6 5 9 5 14C5 18 8 21 12 22C16 21 19 18 19 14C19 9 15 6 12 2ZM12 6L10 3L12 4L14 3L12 6Z"/>
+                    </svg>
+                `;
+                container.appendChild(petal);
+            }
+        }
+
+        // สีและป้ายสัญลักษณ์ตามประเภทกิจกรรม
+        function getTypeBadge(type) {
+            const styles = {
+                flight: { bg: 'bg-indigojp/10 text-indigojp border-indigojp/20', label: 'เที่ยวบิน / สนามบิน' },
+                ticket: { bg: 'bg-torii/10 text-torii border-torii/20', label: 'ตั๋ว / บัตรโดยสาร' },
+                transit: { bg: 'bg-sky-100 text-sky-800 border-sky-200', label: 'การเดินทาง' },
+                hotel: { bg: 'bg-amber-100/80 text-amber-900 border-amber-200', label: 'ที่พัก / โรงแรม' },
+                food: { bg: 'bg-orange-100 text-orange-800 border-orange-200', label: 'อาหาร / คาเฟ่' },
+                spot: { bg: 'bg-emerald-100/80 text-emerald-900 border-emerald-200', label: 'จุดเช็กอิน' },
+                car: { bg: 'bg-purple-100 text-purple-800 border-purple-200', label: 'รถเช่า' }
+            };
+            return styles[type] || styles.spot;
+        }
+
+        // แสดงผลเนื้อหาแพลนเที่ยว
+        function renderItinerary() {
+            const container = document.getElementById('itinerary-container');
+            const filteredDays = currentSelectedDay === 'all' 
+                ? tripData 
+                : tripData.filter(d => d.day === currentSelectedDay);
+
+            container.innerHTML = filteredDays.map(dayObj => {
+                // การ์ดจุดไฮไลต์พร้อมภาพประกอบ
+                const highlightsHTML = dayObj.highlights.map(spot => `
+                    <div class="group bg-white rounded-2xl overflow-hidden border border-washi-200 shadow-sm hover:shadow-md transition flex flex-col">
+                        <div class="relative h-48 sm:h-52 overflow-hidden bg-washi-200">
+                            <img 
+                                src="${spot.image}" 
+                                alt="${spot.name}"
+                                loading="lazy"
+                                onerror="this.onerror=null; this.src='https://placehold.co/800x500/1D3557/FDFBF7?text=${encodeURIComponent(spot.fallbackText)}';"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-washi-50/95 backdrop-blur-sm text-indigojp text-xs font-semibold shadow-sm">
+                                <i class="fa-solid fa-location-dot text-torii mr-1"></i>${spot.tag}
+                            </span>
+                            <h4 class="absolute bottom-3 left-3 right-3 text-white font-bold text-base sm:text-lg leading-snug drop-shadow">
+                                ${spot.name}
+                            </h4>
+                        </div>
+                        <div class="p-4 flex-1 flex items-center">
+                            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">${spot.desc}</p>
+                        </div>
+                    </div>
+                `).join('');
+
+                // หมายเหตุสำคัญประจำวัน
+                const notesHTML = dayObj.dayNotes && dayObj.dayNotes.length > 0 ? `
+                    <div class="bg-torii/5 border-l-4 border-torii rounded-r-xl p-4 mb-6">
+                        <div class="flex items-center gap-2 text-torii font-bold text-sm mb-1.5">
+                            <i class="fa-solid fa-bell"></i>
+                            <span>หมายเหตุสำคัญประจำวัน (Day ${dayObj.day})</span>
+                        </div>
+                        <ul class="space-y-1 text-xs sm:text-sm text-gray-700 list-disc list-inside">
+                            ${dayObj.dayNotes.map(n => `<li>${n}</li>`).join('')}
+                        </ul>
+                    </div>
+                ` : '';
+
+                // ไทม์ไลน์แต่ละช่วงเวลา
+                const timelineHTML = dayObj.schedule.map((item, idx) => {
+                    const typeInfo = getTypeBadge(item.type);
+                    const hasTransit = item.transitDetails && item.transitDetails.length > 0;
+                    const transitId = `transit-${dayObj.day}-${idx}`;
+
+                    return `
+                        <div class="timeline-item relative pl-12 pb-6 last:pb-0">
+                            <div class="timeline-line">
+                                <!-- ไอคอนวงกลมบนเส้นไทม์ไลน์ -->
+                                <div class="absolute left-0 top-0.5 w-10 h-10 rounded-full bg-washi-50 border-2 border-torii text-torii flex items-center justify-center shadow-sm z-10">
+                                    <i class="fa-solid ${item.icon} text-sm"></i>
+                                </div>
+                            </div>
+
+                            <div class="bg-white/90 hover:bg-white rounded-2xl p-4 sm:p-5 border border-washi-200 transition shadow-sm">
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigojp text-white text-xs sm:text-sm font-bold tracking-wide">
+                                            <i class="fa-regular fa-clock text-sakura"></i>
+                                            ${item.time}
+                                        </span>
+                                        <span class="px-2.5 py-0.5 rounded-md border text-[11px] font-medium ${typeInfo.bg}">
+                                            ${typeInfo.label}
+                                        </span>
+                                        ${item.badge ? `
+                                            <span class="px-2.5 py-0.5 rounded-md bg-torii text-white text-[11px] font-semibold shadow-xs">
+                                                <i class="fa-solid fa-tag mr-1"></i>${item.badge}
+                                            </span>
+                                        ` : ''}
+                                    </div>
+
+                                    ${hasTransit ? `
+                                        <button onclick="toggleSingleTransit('${transitId}')" class="text-xs font-medium text-indigojp hover:text-torii flex items-center gap-1 px-2.5 py-1 rounded-lg bg-washi-100 hover:bg-washi-200 transition cursor-pointer">
+                                            <i class="fa-solid fa-train-tram"></i>
+                                            <span>วิธีเดินทาง</span>
+                                            <i id="icon-${transitId}" class="fa-solid ${showTransitDetails ? 'fa-chevron-up' : 'fa-chevron-down'} text-[10px]"></i>
+                                        </button>
+                                    ` : ''}
+                                </div>
+
+                                <h4 class="text-base sm:text-lg font-bold text-indigojp-dark mb-1">
+                                    ${item.location}
+                                </h4>
+                                <p class="text-sm text-gray-700 leading-relaxed">
+                                    ${item.plan}
+                                </p>
+
+                                ${hasTransit ? `
+                                    <div id="${transitId}" class="${showTransitDetails ? '' : 'hidden'} mt-3 pt-3 border-t border-dashed border-washi-300 bg-washi-100/70 rounded-xl p-3.5">
+                                        <div class="text-xs font-bold text-indigojp mb-1.5 flex items-center gap-1.5">
+                                            <i class="fa-solid fa-route text-torii"></i>
+                                            <span>รายละเอียดขั้นตอนการเดินทาง:</span>
+                                        </div>
+                                        <ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">
+                                            ${item.transitDetails.map(step => `
+                                                <li class="flex items-start gap-2">
+                                                    <span class="text-torii mt-1">•</span>
+                                                    <span>${step}</span>
+                                                </li>
+                                            `).join('')}
+                                        </ul>
+                                    </div>
+                                ` : ''}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                return `
+                    <section class="jp-card rounded-3xl overflow-hidden">
+                        <!-- หัวข้อประจำวัน -->
+                        <div class="bg-gradient-to-r from-indigojp via-indigojp-light to-indigojp text-white p-6 sm:p-8 relative overflow-hidden border-b-4 border-torii">
+                            <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2.5 mb-2">
+                                        <span class="px-3 py-1 rounded-lg bg-torii text-white text-xs font-bold tracking-wider uppercase shadow">
+                                            DAY ${dayObj.day} • ${dayObj.date}
+                                        </span>
+                                        <span class="font-serifjp text-sm text-sakura-light tracking-widest">
+                                            ${dayObj.jpTitle}
+                                        </span>
+                                    </div>
+                                    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-white leading-snug">
+                                        ${dayObj.title}
+                                    </h2>
+                                    <p class="text-sm text-washi-200 mt-1.5 font-light">
+                                        ${dayObj.subtitle}
+                                    </p>
+                                </div>
+
+                                <div class="shrink-0 bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl px-4 py-3 text-xs sm:text-sm">
+                                    <div class="text-sakura-light font-medium mb-0.5">
+                                        <i class="fa-solid fa-bed mr-1.5"></i>ที่พักคืนนี้
+                                    </div>
+                                    <div class="font-semibold text-white">${dayObj.hotel}</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-5 sm:p-8 space-y-8">
+                            <!-- ส่วนที่ 1: ไฮไลต์จุดเช็กอินพร้อมภาพประกอบ -->
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <h3 class="text-base sm:text-lg font-bold text-indigojp flex items-center gap-2">
+                                        <span class="w-1.5 h-6 bg-torii rounded-full"></span>
+                                        <span>จุดเช็กอินและสถานที่ท่องเที่ยวสำคัญ (Day ${dayObj.day})</span>
+                                    </h3>
+                                </div>
+                                <div class="grid grid-cols-1 md:grid-cols-${dayObj.highlights.length === 2 ? '2' : '3'} gap-5">
+                                    ${highlightsHTML}
+                                </div>
+                            </div>
+
+                            <!-- ส่วนที่ 2: ตารางไทม์ไลน์การเดินทางแบบละเอียด -->
+                            <div>
+                                <div class="flex items-center justify-between mb-4">
+                                    <h3 class="text-base sm:text-lg font-bold text-indigojp flex items-center gap-2">
+                                        <span class="w-1.5 h-6 bg-indigojp rounded-full"></span>
+                                        <span>ตารางกำหนดการเดินทาง (Itinerary Timeline)</span>
+                                    </h3>
+                                </div>
+
+                                ${notesHTML}
+
+                                <div class="mt-4">
+                                    ${timelineHTML}
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                `;
+            }).join('');
+        }
+
+        // สลับแท็บเลือกดูแต่ละวัน
+        function selectDay(day) {
+            currentSelectedDay = day;
+            document.querySelectorAll('.day-tab').forEach(btn => {
+                const btnDay = btn.getAttribute('data-day');
+                if (String(btnDay) === String(day)) {
+                    btn.classList.add('bg-torii', 'text-white', 'shadow-md');
+                    btn.classList.remove('bg-white', 'text-gray-700', 'hover:bg-washi-200');
+                } else {
+                    btn.classList.remove('bg-torii', 'text-white', 'shadow-md');
+                    btn.classList.add('bg-white', 'text-gray-700', 'hover:bg-washi-200');
+                }
+            });
+            renderItinerary();
+        }
+
+        // เปิด-ปิดรายละเอียดวิธีเดินทางเฉพาะจุด
+        function toggleSingleTransit(id) {
+            const el = document.getElementById(id);
+            const icon = document.getElementById(`icon-${id}`);
+            if (el) {
+                el.classList.toggle('hidden');
+                if (icon) {
+                    icon.classList.toggle('fa-chevron-up');
+                    icon.classList.toggle('fa-chevron-down');
+                }
+            }
+        }
+
+        // เปิด-ปิดรายละเอียดวิธีเดินทางทั้งหมด
+        function toggleAllTransitNotes() {
+            showTransitDetails = !showTransitDetails;
+            const btnText = document.getElementById('toggle-all-text');
+            btnText.textContent = showTransitDetails ? 'ย่อวิธีเดินทางทั้งหมด' : 'แสดงวิธีเดินทางทั้งหมด';
+            renderItinerary();
+        }
+
+        // จัดการ Checklist เตรียมตัว
+        function loadChecklist() {
+            let saved = {};
+            try {
+                saved = JSON.parse(localStorage.getItem('japan_trip_2027_checklist') || '{}');
+            } catch (e) {
+                saved = {};
+            }
+
+            const listContainer = document.getElementById('checklist-items');
+            let checkedCount = 0;
+
+            listContainer.innerHTML = defaultChecklist.map(item => {
+                const isChecked = !!saved[item.id];
+                if (isChecked) checkedCount++;
+                return `
+                    <label class="flex items-start gap-3 p-3.5 rounded-xl border ${isChecked ? 'bg-matcha/10 border-matcha/30' : 'bg-white border-washi-200'} hover:border-torii/50 transition cursor-pointer">
+                        <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleChecklistItem('${item.id}')" class="mt-1 w-4 h-4 accent-torii rounded cursor-pointer">
+                        <div class="flex-1">
+                            <div class="text-sm font-medium ${isChecked ? 'line-through text-gray-400' : 'text-gray-800'}">
+                                ${item.text}
+                            </div>
+                            <span class="inline-block mt-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-washi-200 text-indigojp">
+                                ${item.tag}
+                            </span>
+                        </div>
+                    </label>
+                `;
+            }).join('');
+
+            document.getElementById('checklist-badge').textContent = `${checkedCount}/${defaultChecklist.length}`;
+        }
+
+        function toggleChecklistItem(id) {
+            let saved = {};
+            try {
+                saved = JSON.parse(localStorage.getItem('japan_trip_2027_checklist') || '{}');
+            } catch (e) {
+                saved = {};
+            }
+            saved[id] = !saved[id];
+            try {
+                localStorage.setItem('japan_trip_2027_checklist', JSON.stringify(saved));
+            } catch (e) {}
+            loadChecklist();
+        }
+
+        function toggleChecklistModal() {
+            const modal = document.getElementById('checklist-modal');
+            modal.classList.toggle('hidden');
+            modal.classList.toggle('flex');
+        }
+
+        // เริ่มต้นทำงานเมื่อโหลดหน้าเว็บเสร็จ
+        window.addEventListener('DOMContentLoaded', () => {
+            createSakuraPetals();
+            selectDay('all');
+            loadChecklist();
+        });
+    </script>
+</body>
+</html>
